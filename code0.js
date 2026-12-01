@@ -130,7 +130,7 @@ if (isConditionTrue_0) {
 gdjs.Game_32SceneCode.mapOfGDgdjs_9546Game_959532SceneCode_9546GDTargetObjects1Objects = Hashtable.newFrom({"Target": gdjs.Game_32SceneCode.GDTargetObjects1});
 gdjs.Game_32SceneCode.mapOfGDgdjs_9546Game_959532SceneCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.Game_32SceneCode.GDPlayerObjects1});
 gdjs.Game_32SceneCode.mapOfGDgdjs_9546Game_959532SceneCode_9546GDTargetObjects1Objects = Hashtable.newFrom({"Target": gdjs.Game_32SceneCode.GDTargetObjects1});
-gdjs.Game_32SceneCode.userFunc0x993bb8 = function GDJSInlineCode(runtimeScene) {
+gdjs.Game_32SceneCode.userFunc0x127fc20 = function GDJSInlineCode(runtimeScene) {
 if (runtimeScene.getTimeManager().isFirstFrame()) {
   const saved = Number(localStorage.getItem("iangRunnerBest") || 0);
   if (saved > 0) runtimeScene.getVariables().get("Best").setNumber(saved);
@@ -147,7 +147,7 @@ if (bests.length > 0) { bests[0].setX(camX - 620); bests[0].setY(camY - 300); }
 const overs = runtimeScene.getObjects("GameOverText");
 if (overs.length > 0) { overs[0].setX(camX - 260); overs[0].setY(camY - 40); }
 };
-gdjs.Game_32SceneCode.userFunc0x993c90 = function GDJSInlineCode(runtimeScene) {
+gdjs.Game_32SceneCode.userFunc0x127fcf8 = function GDJSInlineCode(runtimeScene) {
 const vars = runtimeScene.getVariables();
 if (vars.get("GameOver").getAsNumber() === 1) {
   if (vars.get("Saved").getAsNumber() === 0) {
@@ -369,7 +369,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.Game_32SceneCode.userFunc0x993bb8(runtimeScene);
+gdjs.Game_32SceneCode.userFunc0x127fc20(runtimeScene);
 
 }
 
@@ -377,7 +377,7 @@ gdjs.Game_32SceneCode.userFunc0x993bb8(runtimeScene);
 {
 
 
-gdjs.Game_32SceneCode.userFunc0x993c90(runtimeScene);
+gdjs.Game_32SceneCode.userFunc0x127fcf8(runtimeScene);
 
 }
 
