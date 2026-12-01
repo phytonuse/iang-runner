@@ -1,0 +1,12 @@
+{
+  "name": "iang-runner",
+  "short_name": "iang-runner",
+  "id": "com.iangtests.runner",
+  "description": "Iang Runner: endless runner. Auto-run, jump the spike bots, shoot targets. Score = distance, speed ramps up, best score saved on device.",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
